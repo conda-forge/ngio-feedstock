@@ -189,5 +189,4 @@ Feedstock Maintainers
 
 * [@jluethi](https://github.com/jluethi/)
 * [@lorenzocerrone](https://github.com/lorenzocerrone/)
-* [@tcompa](https://github.com/tcompa/)
 
