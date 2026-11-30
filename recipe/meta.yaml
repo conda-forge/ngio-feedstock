@@ -1,5 +1,5 @@
 {% set name = "ngio" %}
-{% set version = "1.1.5" %}
+{% set version = "1.1.6" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,12 +8,12 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ngio-{{ version }}.tar.gz
-  sha256: 1cf4a2674281b210fc2e944aa45c05c22e74c71b8070f973ffbfbbcb4f749db4
+  sha256: 88794fb223681f25746901f02e5918c6d984941d5a9620c6f77599dd26f4012d
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 1
+  number: 0
 
 requirements:
   host:
